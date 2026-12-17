@@ -17,11 +17,5 @@
 
 <hr>
 
-## Projects
-<br>
-
-Explainable Chess Engine - Python
-
-Zombie Game - Unity
 
 <hr>
